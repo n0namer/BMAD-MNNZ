@@ -172,4 +172,3 @@ Do not optimize a stage that is no longer on the acceptance critical path.
 ## Current evidence note
 
 Historical Capability Lab evidence indicates Goal Owner/sticky-thread execution is technically viable and has shown a positive wall/handoff signal, but it is not automatically promoted to global default from that evidence alone. Use current Capability Lab reducer/readback before citing exact percentages or status.
-
