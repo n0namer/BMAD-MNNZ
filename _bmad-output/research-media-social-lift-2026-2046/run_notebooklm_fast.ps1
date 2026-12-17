@@ -1,0 +1,7 @@
+$env:PYTHONIOENCODING="utf-8"; chcp 65001 | Out-Null; $cli="$env:APPDATA\uv\tools\notebooklm-py\Scripts\notebooklm.exe"; $nb="13643d08-b03b-4d78-82e1-2cf0cafa227c"; $qs=@(
+"Russia population ageing 60 plus older adults social isolation loneliness family care anxiety pension and wellbeing official data studies 2024 2026",
+"Do social impact nonprofits receive free event access media rotation in-kind sponsorship venues influencer celebrity support and earned media evidence CSR partnerships case studies",
+"Social cause influencer authenticity trust audience engagement reputation prosocial content cause fit transparency and conversion to long term personal brand empirical studies 2024 2026",
+"Community dance and group movement for older adults intergenerational programs social participation physical function safety systematic reviews randomized trials",
+"How social impact projects monetize through corporate CSR sponsorship municipal contracts foundation grants event production impact reporting and partnerships in Russia"
+); foreach($q in $qs){ Write-Output "QUERY=$q"; & $cli source add-research $q -n $nb --mode fast --no-wait --json; if($LASTEXITCODE -ne 0){Write-Output "RESEARCH_START_FAILED=$LASTEXITCODE"} }

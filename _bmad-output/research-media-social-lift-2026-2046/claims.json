@@ -1,0 +1,268 @@
+[
+  {
+    "claim": "Global population aged 60+ projections 2030/2050",
+    "class": "demography",
+    "pub_date": "2025-10"
+  },
+  {
+    "claim": "WHO social connection and loneliness evidence",
+    "class": "social-connection",
+    "pub_date": "2025-06"
+  },
+  {
+    "claim": "WHO older-adult mental-health and community intervention guidance",
+    "class": "public-health-guidance",
+    "pub_date": "2026-01"
+  },
+  {
+    "claim": "UN World Population Prospects 2024 country/global demographic indicators",
+    "class": "demography",
+    "pub_date": "2024-07"
+  },
+  {
+    "claim": "UN WPP 2024 medium scenario summary",
+    "class": "demography",
+    "pub_date": "2024-11"
+  },
+  {
+    "claim": "Reuters Institute Digital News Report 2026 online news routes",
+    "class": "media-behavior",
+    "pub_date": "2026-06"
+  },
+  {
+    "claim": "Reuters Institute 2026 creator trust and impartiality",
+    "class": "creator-trust",
+    "pub_date": "2026-06"
+  },
+  {
+    "claim": "Russia internet and social-media adoption estimates",
+    "class": "digital-market",
+    "pub_date": "2026-10"
+  },
+  {
+    "claim": "VK Company Q3 2026 platform-reported audience metrics",
+    "class": "platform-reach",
+    "pub_date": "2026-11"
+  },
+  {
+    "claim": "FAS 2026 advertising restrictions and transition interpretation",
+    "class": "regulatory",
+    "pub_date": "2026-03"
+  },
+  {
+    "claim": "Dance intervention meta-analysis",
+    "class": "intervention-evidence",
+    "pub_date": "2026-05"
+  },
+  {
+    "claim": "CAF Russia giving metrics",
+    "class": "philanthropy",
+    "pub_date": "2026-12"
+  },
+  {
+    "claim": "VCIOM Russia charity survey",
+    "class": "philanthropy",
+    "pub_date": "2024-12"
+  },
+  {
+    "claim": "135-FZ current consolidated text, official registry checked 2026-12-14",
+    "class": "legal",
+    "pub_date": "2026-12",
+    "original_pub_date": "1995-08-11"
+  },
+  {
+    "claim": "Civil Code Part II Art.582 current consolidated text, official registry checked 2026-12-14",
+    "class": "legal",
+    "pub_date": "2026-12",
+    "original_pub_date": "1996-01-26"
+  },
+  {
+    "claim": "Edelman influencer trust transfer",
+    "class": "trust-transfer",
+    "pub_date": "2026-01"
+  },
+  {
+    "claim": "CSR motive and NGO-business fit experiment",
+    "class": "csr-trust",
+    "pub_date": "2022-04"
+  },
+  {
+    "claim": "UN DESA 2025 corroboration of global 60+ population",
+    "class": "demography",
+    "pub_date": "2025-01"
+  },
+  {
+    "claim": "Post-pandemic loneliness interventions review, 79 studies",
+    "class": "intervention-evidence",
+    "pub_date": "2026-05"
+  },
+  {
+    "claim": "Group-based treatment and internet training loneliness review",
+    "class": "intervention-evidence",
+    "pub_date": "2024-05"
+  },
+  {
+    "claim": "Intergenerational active-ageing programs review, 26 studies",
+    "class": "intergenerational-evidence",
+    "pub_date": "2026-03"
+  },
+  {
+    "claim": "Campbell intergenerational program RCT review, loneliness evidence",
+    "class": "intergenerational-evidence",
+    "pub_date": "2023-01"
+  },
+  {
+    "claim": "Social prescribing RCT meta-analysis, 26 RCTs",
+    "class": "social-prescribing",
+    "pub_date": "2026-07"
+  },
+  {
+    "claim": "Mechanistic loneliness intervention meta-analysis, 35 RCTs",
+    "class": "intervention-evidence",
+    "pub_date": "2025-10"
+  },
+  {
+    "claim": "Foundation Generation Sochi senior program reach",
+    "class": "local-partners",
+    "pub_date": "2025-12"
+  },
+  {
+    "claim": "Hosta KTsSON senior clubs and volunteer programs",
+    "class": "local-partners",
+    "pub_date": "2026-12"
+  },
+  {
+    "claim": "Skorei Dobrei older-adult care and events programs",
+    "class": "local-partners",
+    "pub_date": "2026-12"
+  },
+  {
+    "claim": "Alliance foundation business-NPO network",
+    "class": "local-partners",
+    "pub_date": "2026-12"
+  },
+  {
+    "claim": "Service of Good Deeds Sochi older-adult care",
+    "class": "local-partners",
+    "pub_date": "2026-12"
+  },
+  {
+    "claim": "Federal Law 72-FZ current status checked in official registry 2026-12-14",
+    "class": "legal",
+    "pub_date": "2026-12",
+    "original_pub_date": "2025-04-07"
+  },
+  {
+    "claim": "2024 animal-welfare livestream fundraising spike and public questions on transport, budget and reporting",
+    "class": "animal-welfare",
+    "pub_date": "2024-02"
+  },
+  {
+    "claim": "Streetcat remote-feeding product and operational issues",
+    "class": "animal-business",
+    "pub_date": "2024-01"
+  },
+  {
+    "claim": "2026 fake animal-rescue livestream fundraising fraud report",
+    "class": "animal-fraud",
+    "pub_date": "2026-12"
+  },
+  {
+    "claim": "Organizer response to 2024 animal-welfare livestream fundraiser",
+    "class": "animal-welfare",
+    "pub_date": "2024-02"
+  },
+  {
+    "claim": "FNS explanation: gratuitous transfers between individuals are not automatically taxable; payments for goods/services differ",
+    "class": "tax",
+    "pub_date": "2025-04"
+  },
+  {
+    "claim": "FNS letter on cash gifts between individuals, reproduced by 1C",
+    "class": "tax",
+    "pub_date": "2026-07"
+  },
+  {
+    "claim": "323-FZ Art.38 current consolidated definition of medical device, checked 2026-12-14",
+    "class": "legal",
+    "pub_date": "2026-12",
+    "original_pub_date": "2011-11-21"
+  },
+  {
+    "claim": "152-FZ Art.10 current consolidated special category of health data, checked 2026-12-14",
+    "class": "legal",
+    "pub_date": "2026-12",
+    "original_pub_date": "2006-07-27"
+  },
+  {
+    "claim": "Russia pensioner count and older-generation affordability context",
+    "class": "affordability",
+    "pub_date": "2025-12"
+  },
+  {
+    "claim": "Mantera Foundation official site: social sport, local communities, NPO partnership and public contact",
+    "class": "local-partners",
+    "pub_date": "2026-12",
+    "original_pub_date": "2025-01"
+  },
+  {
+    "claim": "September 2026 Sochi business-NPO roundtable: organizer, Mantera support, reported 80+ guests and 15+ experts",
+    "class": "local-partners",
+    "pub_date": "2026-09"
+  },
+  {
+    "claim": "Alliance Foundation official site: connects Sochi business, residents and NPOs; corporate partnership",
+    "class": "local-partners",
+    "pub_date": "2026-12"
+  },
+  {
+    "claim": "Sochi Park/Bogatyr social partnership and accessibility work reported in local media",
+    "class": "local-partners",
+    "pub_date": "2026-09"
+  },
+  {
+    "claim": "VCIOM volunteering: 27% help older/disabled/homeless people; 27% help homeless animals",
+    "class": "public-salience",
+    "pub_date": "2025-12"
+  },
+  {
+    "claim": "HSE donation monitoring: older people 24% vs animals 19% among donors",
+    "class": "public-salience",
+    "pub_date": "2025-03"
+  },
+  {
+    "claim": "VCIOM pet survey: 70% pet ownership; 95% believe pets help older people avoid loneliness",
+    "class": "public-salience",
+    "pub_date": "2025-11"
+  },
+  {
+    "claim": "Russian 2023 federal health-status sample: 53.4% aged 60+ self-report moderate/severe subjective anxiety/depressive symptoms",
+    "class": "eldercare-symptoms",
+    "pub_date": "2025-02"
+  },
+  {
+    "claim": "Gazprom-Media PRO media-support mechanisms for NPOs and older generations",
+    "class": "csr-media",
+    "pub_date": "2025-12"
+  },
+  {
+    "claim": "Gazprom-Media practical guidance for NPO-media relationships",
+    "class": "csr-media",
+    "pub_date": "2023-03"
+  },
+  {
+    "claim": "SIBUR Formula of Good Deeds 2026 geography, eligibility and results",
+    "class": "csr-program",
+    "pub_date": "2026-08"
+  },
+  {
+    "claim": "Gazprom-Media PRO historical media inventory for selected NPO partners",
+    "class": "csr-media",
+    "pub_date": "2023-01"
+  },
+  {
+    "claim": "UNECE Ageing Policies Database: Russia 65+ population 18.4% in 2026 and 23.8% by 2050",
+    "class": "demography",
+    "pub_date": "2026-12"
+  }
+]
